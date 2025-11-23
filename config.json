@@ -1,0 +1,24 @@
+{
+  "banners": {
+    "verify": {
+      "dm": "https://cdn.discordapp.com/attachments/1299884084356579439/1397635767123054735/vrf_dm.gif",
+      "log": "https://cdn.discordapp.com/attachments/1299884084356579439/1397635917627392172/vrf_logs.gif"
+    },
+    "warn": {
+      "dm": "https://media.discordapp.net/attachments/1299884084356579439/1397636069012541463/dm_warn.gif",
+      "log": "https://media.discordapp.net/attachments/1299884084356579439/1397636069012541463/dm_warn.gif"
+    },
+    "jail": {
+      "dm": "https://cdn.discordapp.com/attachments/1299884084356579439/1397636939540074588/logs_jail_w_dm.gif",
+      "log": "https://cdn.discordapp.com/attachments/1299884084356579439/1397636939540074588/logs_jail_w_dm.gif"
+    },
+    "unjail": {
+      "dm": "https://media.discordapp.net/attachments/1299884084356579439/1397637145522606170/unjjail_dm_w_logs.gif",
+      "log": "https://media.discordapp.net/attachments/1299884084356579439/1397637145522606170/unjjail_dm_w_logs.gif"
+    },
+    "ban": {
+      "dm": "https://cdn.discordapp.com/attachments/1299884084356579439/1397635127764324352/ban_dm.gif",
+      "log": "https://cdn.discordapp.com/attachments/1299884084356579439/1397635127764324352/ban_dm.gif"
+    }
+  }
+}

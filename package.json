@@ -1,0 +1,26 @@
+{
+  "name": "𝐀𝐋𝐓 𝐅𝟒 bot",
+  "version": "1.0.0",
+  "description": "2M Tajma3ona ひ - Discord Bot for verification, jail, warn, unjail, logs and more.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "verification",
+    "jail",
+    "warn"
+  ],
+  "author": "Zaw",
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "cors": "^2.8.5",
+    "discord.js": "^14.20.0",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  }
+}
